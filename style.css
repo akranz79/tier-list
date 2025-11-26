@@ -1,0 +1,68 @@
+body {
+    background: #222;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 20px;
+}
+
+.title {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+#tierlist {
+    width: 80%;
+    margin: 0 auto;
+}
+
+.tier {
+    display: flex;
+    margin-bottom: 10px;
+    border: 2px solid #333;
+}
+
+.tier-label {
+    width: 80px;
+    font-size: 30px;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: black;
+}
+
+.tier-content {
+    display: flex;
+    flex-wrap: wrap;
+    min-height: 60px;
+    width: 100%;
+    padding: 5px;
+    border-left: 2px solid #333;
+    background: #444;
+}
+
+.item {
+    padding: 8px 12px;
+    margin: 5px;
+    background: #666;
+    border-radius: 5px;
+    cursor: grab;
+    user-select: none;
+}
+
+.item:active {
+    cursor: grabbing;
+}
+
+/* Cores das tiers */
+.s { background: #ff4d4d; }
+.a { background: #ff944d; }
+.b { background: #ffe44d; }
+.c { background: #4dff4d; }
+.d { background: #4db8ff; }
+
+#items {
+    margin-top: 25px;
+    display: flex;
+    flex-wrap: wrap;
+}
